@@ -1,0 +1,16 @@
+{
+ "D1_oracle_positions": {
+  "motion": 0.7929999828338623,
+  "dir_x": 0.9929999709129333
+ },
+ "D2_readout_floor": {
+  "attentive": 0.9240000247955322,
+  "st-attentive": 0.9359999895095825
+ },
+ "D3_far_token_colour": {
+  "raw-patches": 0.17000000178813934,
+  "random-init": 0.949999988079071,
+  "V-JEPA": 1.0,
+  "V-JEPA + VICReg": 0.9990000128746033
+ }
+}

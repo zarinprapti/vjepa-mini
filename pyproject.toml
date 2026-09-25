@@ -1,0 +1,13 @@
+[project]
+name = "vjepa-mini"
+version = "0.1.0"
+description = "A small V-JEPA-style self-supervised video model with a controlled evaluation suite"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+video = ["av>=11"]
+
+[tool.setuptools]
+packages = ["vjepa_mini"]
